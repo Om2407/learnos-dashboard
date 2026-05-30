@@ -18,8 +18,7 @@ const CARD_GRADIENTS = [
 ];
 
 function getDynamicIcon(iconName: string) {
-  const icons = LucideIcons as Record<string, React.ComponentType<{ className?: string }>>;
-  // Convert snake_case or kebab-case to PascalCase
+const icons = LucideIcons as unknown as Record<string, React.ComponentType<{ className?: string }>>;  // Convert snake_case or kebab-case to PascalCase
   const pascalCase = iconName
     .split(/[-_]/)
     .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
