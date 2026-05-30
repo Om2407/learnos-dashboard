@@ -3,6 +3,10 @@
 A futuristic, animated student learning dashboard built as part of the Frontend Intern Challenge. Dark mode, Bento grid layout, live Supabase data, and smooth Framer Motion animations throughout.
 
 **Live Demo:** [your-app.vercel.app](https://learnos-dashboard-om.vercel.app/)
+
+
+
+
 <img width="1919" height="868" alt="image" src="https://github.com/user-attachments/assets/962cdb08-59c2-4587-bc15-736c67ad0e0c" />
 
 ---
@@ -136,3 +140,7 @@ src/
 └── types/
     └── index.ts           # TypeScript interfaces
 ```
+
+
+
+Made By Om Gupta❤️
